@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: self-supervised-learner
+Version: 0.1.0
+Summary: Contrastive learning on synthetic vector pairs with NumPy
+Author: Contributors
+License: MIT
+Keywords: self-supervised,contrastive
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Self-Supervised Learner
+
+Trains a linear projector with a InfoNCE-style contrastive loss on augmented synthetic pairs.

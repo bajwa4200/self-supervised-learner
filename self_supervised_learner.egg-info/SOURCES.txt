@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+self_supervised_learner.egg-info/PKG-INFO
+self_supervised_learner.egg-info/SOURCES.txt
+self_supervised_learner.egg-info/dependency_links.txt
+self_supervised_learner.egg-info/requires.txt
+self_supervised_learner.egg-info/top_level.txt
+ssllearner/__init__.py
+ssllearner/core.py
+tests/test_ssllearner.py
